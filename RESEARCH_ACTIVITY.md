@@ -483,3 +483,4 @@ Clinical Computer Vision Screening Research & Validation Log
 - [2026-11-24 22:54] Milestone #010: Completed cross-validation partition audit on held-out multicenter splits.
 - [2026-11-25 22:30] Milestone #007: Verified cross-platform inference latency consistency on ARM64 and x86_64 architectures.
 - [2026-11-28 00:31] Milestone #007: Audited multi-center held-out evaluation metrics across LOCS III cataract cohorts.
+- [2026-11-29 22:16] Milestone #005: Audited Scleral Yellowness Index chromatic thresholds against ambient lux variance.
