@@ -46,3 +46,4 @@ Grad-CAM layer4 convolutional attribution map extraction details.
 Validation ensuring aspect ratio padding generates 224x224 squares.
 Standardized LOINC and SNOMED-CT codes for ocular biomarkers.
 Capillary loops in the tarsal conjunctiva and pallor correlation.
+Rootless Podman container configuration on Linux medical stations.
