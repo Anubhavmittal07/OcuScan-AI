@@ -22,3 +22,4 @@ Data minimization protocols when querying external clinical APIs.
 Validation check ensuring pregnancy status defaults to non-pregnant.
 Clinical protocol for assessing bilateral symmetry across both eyes.
 Container orchestration guidelines for local hospital intranet servers.
+Corneal tear film reflections suppression during clinical imaging.
