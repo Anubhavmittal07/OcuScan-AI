@@ -18,3 +18,4 @@ Color constancy normalization using 24-patch calibration charts.
 Framing criteria for everted lower eyelid mucosal exposure.
 Comparative parameter counts and memory usage across ResNet backbones.
 LOCS III photographic standards for grading nuclear opacification.
+Data minimization protocols when querying external clinical APIs.
