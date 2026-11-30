@@ -37,3 +37,4 @@ Verification of ISO-8601 UTC timestamp formatting in session audits.
 Performance parity auditing across Fitzpatrick skin phototypes.
 Checklist for auditing deep learning models prior to deployment.
 Multi-core CPU tensor batching speedup for bilateral captures.
+Technical analysis of resolution confounders in legacy eye datasets.
