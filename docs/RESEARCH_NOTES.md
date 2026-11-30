@@ -61,3 +61,4 @@ CSS responsive styling for mobile and desktop clinical portals.
 Informed consent state transitions and patient rights management.
 Email validation utility tests verifying standard medical domains.
 Reliability gate logic blocking unverified dataset predictions.
+Low-power edge hardware specs for field community screenings.
