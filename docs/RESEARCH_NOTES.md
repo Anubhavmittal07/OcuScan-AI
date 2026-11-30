@@ -60,3 +60,4 @@ Primary care clinical referral cutoffs for symptomatic anemia.
 CSS responsive styling for mobile and desktop clinical portals.
 Informed consent state transitions and patient rights management.
 Email validation utility tests verifying standard medical domains.
+Reliability gate logic blocking unverified dataset predictions.
