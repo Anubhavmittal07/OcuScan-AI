@@ -35,3 +35,4 @@ Daylight balanced 5000K lux requirements for screening rooms.
 Square aspect ratio padding and bicubic tensor interpolation notes.
 Verification of ISO-8601 UTC timestamp formatting in session audits.
 Performance parity auditing across Fitzpatrick skin phototypes.
+Checklist for auditing deep learning models prior to deployment.
