@@ -32,3 +32,4 @@ World Health Organization 2024 hemoglobin cutoff classifications.
 Biomarker calculation validating pupillary optical transparency.
 Laplacian filter variance threshold for discarding blurred captures.
 Daylight balanced 5000K lux requirements for screening rooms.
+Square aspect ratio padding and bicubic tensor interpolation notes.
