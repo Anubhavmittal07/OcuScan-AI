@@ -29,3 +29,4 @@ Verification ensuring image contrast metrics are strictly non-negative.
 Bulbar sclera yellow-to-blue reflectance ratio for jaundice screening.
 Distinguishing peripheral corneal arcus senilis from central cataracts.
 World Health Organization 2024 hemoglobin cutoff classifications.
+Biomarker calculation validating pupillary optical transparency.
