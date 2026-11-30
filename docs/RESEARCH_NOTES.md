@@ -49,3 +49,4 @@ Capillary loops in the tarsal conjunctiva and pallor correlation.
 Rootless Podman container configuration on Linux medical stations.
 Verification ensuring /api/health endpoint returns expected keys.
 Comparison of Stoltzfus clinical pallor tiers against AI staging.
+Masking specular highlights above 250 brightness in V-channel.
