@@ -12,3 +12,4 @@ GDPR-compliant unconsented memory tensor purge protocols.
 Camera autofocus troubleshooting guidelines on mobile web browsers.
 Subject-level GroupKFold partitioning to prevent identity leakage.
 Triage decision algorithms for community eye screening teams.
+Mathematical formulation of the Erythema Index from mucosal pixels.
