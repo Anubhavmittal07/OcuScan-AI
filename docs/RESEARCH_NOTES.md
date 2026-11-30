@@ -25,3 +25,4 @@ Container orchestration guidelines for local hospital intranet servers.
 Corneal tear film reflections suppression during clinical imaging.
 Validation rule rejecting negative or invalid patient age inputs.
 Thermal throttling prevention on low-power battery screening devices.
+Verification ensuring image contrast metrics are strictly non-negative.
