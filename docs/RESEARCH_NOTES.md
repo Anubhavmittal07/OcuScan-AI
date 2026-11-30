@@ -31,3 +31,4 @@ Distinguishing peripheral corneal arcus senilis from central cataracts.
 World Health Organization 2024 hemoglobin cutoff classifications.
 Biomarker calculation validating pupillary optical transparency.
 Laplacian filter variance threshold for discarding blurred captures.
+Daylight balanced 5000K lux requirements for screening rooms.
