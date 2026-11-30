@@ -52,3 +52,4 @@ Comparison of Stoltzfus clinical pallor tiers against AI staging.
 Masking specular highlights above 250 brightness in V-channel.
 Decision logic synthesizing classification outputs for injection.
 Session export schema dictionary validation test suite.
+Equitable screening algorithms for resource-constrained clinics.
