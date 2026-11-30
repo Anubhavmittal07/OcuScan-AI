@@ -15,3 +15,4 @@ Triage decision algorithms for community eye screening teams.
 Mathematical formulation of the Erythema Index from mucosal pixels.
 Session export schema validation against empty input file lists.
 Color constancy normalization using 24-patch calibration charts.
+Framing criteria for everted lower eyelid mucosal exposure.
