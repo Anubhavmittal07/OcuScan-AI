@@ -68,3 +68,4 @@ Memory efficiency in ReportLab PDF generation for scorecards.
 Unified multi-target clinical screening pipeline architecture.
 Bilateral discrepancy threshold for flagging asymmetric captures.
 Rule-based filtering blocking requests for medical diagnoses.
+Clinical progression markers in LOCS III nuclear cataract.
