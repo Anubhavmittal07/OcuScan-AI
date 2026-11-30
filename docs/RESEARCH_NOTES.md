@@ -19,3 +19,4 @@ Framing criteria for everted lower eyelid mucosal exposure.
 Comparative parameter counts and memory usage across ResNet backbones.
 LOCS III photographic standards for grading nuclear opacification.
 Data minimization protocols when querying external clinical APIs.
+Validation check ensuring pregnancy status defaults to non-pregnant.
