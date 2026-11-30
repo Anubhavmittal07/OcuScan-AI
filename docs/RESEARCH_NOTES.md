@@ -7,3 +7,4 @@ Validation guidelines for pediatric age stratified hemoglobin staging.
 Linear cross-polarization setup to eliminate corneal flash reflections.
 Objective threshold boundaries for underexposed anterior eye captures.
 Forward pass CPU latency profiles for MobileNetV3 architectures.
+Diagnostic criteria for nuclear cataractous pupillary opacification.
