@@ -6,3 +6,4 @@ HL7 FHIR DiagnosticReport resource mappings for session exports.
 Validation guidelines for pediatric age stratified hemoglobin staging.
 Linear cross-polarization setup to eliminate corneal flash reflections.
 Objective threshold boundaries for underexposed anterior eye captures.
+Forward pass CPU latency profiles for MobileNetV3 architectures.
