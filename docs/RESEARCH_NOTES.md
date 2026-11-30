@@ -53,3 +53,4 @@ Masking specular highlights above 250 brightness in V-channel.
 Decision logic synthesizing classification outputs for injection.
 Session export schema dictionary validation test suite.
 Equitable screening algorithms for resource-constrained clinics.
+Post-training int8 dynamic quantization speedups on ARM64.
