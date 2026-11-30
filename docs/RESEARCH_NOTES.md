@@ -55,3 +55,4 @@ Session export schema dictionary validation test suite.
 Equitable screening algorithms for resource-constrained clinics.
 Post-training int8 dynamic quantization speedups on ARM64.
 Age-adapted clinical hemoglobin thresholds for adult females.
+Graceful handling of corrupt or missing image files on disk.
