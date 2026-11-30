@@ -3,3 +3,4 @@ Ambient illumination standards for standardized ocular photography.
 Extreme hemoglobin boundary checks for clinical safety assurance.
 Palpebral microvascular pallor correlation with venous hematocrit.
 HL7 FHIR DiagnosticReport resource mappings for session exports.
+Validation guidelines for pediatric age stratified hemoglobin staging.
