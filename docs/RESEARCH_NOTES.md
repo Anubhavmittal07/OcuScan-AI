@@ -27,3 +27,4 @@ Validation rule rejecting negative or invalid patient age inputs.
 Thermal throttling prevention on low-power battery screening devices.
 Verification ensuring image contrast metrics are strictly non-negative.
 Bulbar sclera yellow-to-blue reflectance ratio for jaundice screening.
+Distinguishing peripheral corneal arcus senilis from central cataracts.
