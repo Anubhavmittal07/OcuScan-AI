@@ -40,3 +40,4 @@ Multi-core CPU tensor batching speedup for bilateral captures.
 Technical analysis of resolution confounders in legacy eye datasets.
 Histological microvascular density in palpebral mucosal tissue.
 MIME type validation restricting uploads to supported image formats.
+Luminance-only CLAHE equalization preserving chromatic fidelity.
