@@ -71,3 +71,4 @@ Rule-based filtering blocking requests for medical diagnoses.
 Clinical progression markers in LOCS III nuclear cataract.
 SQLite persistence schema for patient screening audit trails.
 Adaptive histogram equalization bounds on luminance channels.
+Return type verification for image quality metrics dictionaries.
