@@ -64,3 +64,4 @@ Reliability gate logic blocking unverified dataset predictions.
 Low-power edge hardware specs for field community screenings.
 Physiological hemoglobin variations in healthy pediatric cohorts.
 Regex-based patient identification and PII redaction patterns.
+Memory efficiency in ReportLab PDF generation for scorecards.
