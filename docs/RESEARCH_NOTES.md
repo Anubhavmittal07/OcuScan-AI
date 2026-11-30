@@ -8,3 +8,4 @@ Linear cross-polarization setup to eliminate corneal flash reflections.
 Objective threshold boundaries for underexposed anterior eye captures.
 Forward pass CPU latency profiles for MobileNetV3 architectures.
 Diagnostic criteria for nuclear cataractous pupillary opacification.
+GDPR-compliant unconsented memory tensor purge protocols.
