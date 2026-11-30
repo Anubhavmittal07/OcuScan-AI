@@ -59,3 +59,4 @@ Graceful handling of corrupt or missing image files on disk.
 Primary care clinical referral cutoffs for symptomatic anemia.
 CSS responsive styling for mobile and desktop clinical portals.
 Informed consent state transitions and patient rights management.
+Email validation utility tests verifying standard medical domains.
