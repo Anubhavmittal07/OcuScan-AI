@@ -10,3 +10,4 @@ Forward pass CPU latency profiles for MobileNetV3 architectures.
 Diagnostic criteria for nuclear cataractous pupillary opacification.
 GDPR-compliant unconsented memory tensor purge protocols.
 Camera autofocus troubleshooting guidelines on mobile web browsers.
+Subject-level GroupKFold partitioning to prevent identity leakage.
