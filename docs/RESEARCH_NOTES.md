@@ -72,3 +72,4 @@ Clinical progression markers in LOCS III nuclear cataract.
 SQLite persistence schema for patient screening audit trails.
 Adaptive histogram equalization bounds on luminance channels.
 Return type verification for image quality metrics dictionaries.
+Reviewed reliability gates, session export schema edge cases, and PII redaction test coverage.
